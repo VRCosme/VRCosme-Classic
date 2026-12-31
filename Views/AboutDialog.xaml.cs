@@ -9,7 +9,7 @@ namespace VRCosme.Views;
 public partial class AboutDialog : Window
 {
     private const string XUrl = "https://x.com/mu_natuki";
-    private const string GitHubUrl = "https://github.com/natuki53/VRCosme";
+    private const string GitHubUrl = "https://github.com/VRCosme/VRCosme-Classic";
 
     public AboutDialog()
     {

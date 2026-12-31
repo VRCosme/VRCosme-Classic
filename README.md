@@ -26,8 +26,8 @@ VRCosme Classic は、VRChat 向けの写真レタッチに特化した従来の
 ## ダウンロード
 
 - 後継版 VRCosme: <https://vrcosme.com/>
-- VRCosme Classic 最新版: <https://github.com/natuki53/VRCosme/releases/latest/download/VRCosme_Setup.exe>
-- VRCosme Classic リリース一覧: <https://github.com/natuki53/VRCosme/releases>
+- VRCosme Classic 最新版: <https://github.com/VRCosme/VRCosme-Classic/releases/latest/download/VRCosme_Setup.exe>
+- VRCosme Classic リリース一覧: <https://github.com/VRCosme/VRCosme-Classic/releases>
 
 新しく利用を始める場合は、後継版 VRCosme をおすすめします。
 
@@ -72,4 +72,4 @@ Windows インストーラーで配布するバイナリにも、同じ `LICENSE
 
 ## フィードバック
 
-- Issues: <https://github.com/natuki53/VRCosme/issues>
+- Issues: <https://github.com/VRCosme/VRCosme-Classic/issues>

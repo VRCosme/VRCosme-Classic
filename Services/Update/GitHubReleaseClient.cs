@@ -23,8 +23,8 @@ public sealed class GitHubReleaseAsset
 
 public static class GitHubReleaseClient
 {
-    private const string LatestReleaseUrl = "https://api.github.com/repos/natuki53/VRCosme/releases/latest";
-    private const string ReleasesUrl = "https://api.github.com/repos/natuki53/VRCosme/releases?per_page=100";
+    private const string LatestReleaseUrl = "https://api.github.com/repos/VRCosme/VRCosme-Classic/releases/latest";
+    private const string ReleasesUrl = "https://api.github.com/repos/VRCosme/VRCosme-Classic/releases?per_page=100";
     private static readonly HttpClient Client = CreateClient();
     private static readonly JsonSerializerOptions JsonOptions = new()
     {
